@@ -1,16 +1,18 @@
-
 export default function ProductInfo({ data, setData }) {
   const handleDelete = (id) => {
     let newData = data.filter((e) => e.id !== id);
     setData(newData);
   };
   return (
-    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 p-20">
+    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 p-10">
       {data.map((e) => (
-        <div key={e.id} className="bg-gray-900 text-gray-50 relative border-2 border-white">
+        <div
+          key={e.id}
+          className="bg-gray-900 text-gray-50 relative border-2 border-white"
+        >
           <button
             onClick={() => handleDelete(e.id)}
-            className="absolute top-0 right-0 bg-red-500 text-white flex justify-center items-center px-3 text-2xl m-2 rounded-full bg-opacity-10 cursor-pointer"
+            className="absolute top-0 right-0 bg-red-500  text-white flex justify-center items-center px-3 text-2xl m-2 rounded-full opacity-40 cursor-pointer"
           >
             X
           </button>

@@ -70,7 +70,8 @@ export default function Product() {
   
     ])
   return (
-    <div className='flex justify-center items-center w-full'>
+    <div className='flex flex-col justify-center items-center w-full'>
+        <h1 className='text-5xl  font-bold text-gray-200 mt-10'>Products</h1>
         <ProductInfo data={data} setData={setData} />
     </div>
   )
