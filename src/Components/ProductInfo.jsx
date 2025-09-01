@@ -7,7 +7,7 @@ export default function ProductInfo({ data, setData }) {
   return (
     <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 p-20">
       {data.map((e) => (
-        <div key={e.id} className="bg-gray-900 text-gray-50 relative">
+        <div key={e.id} className="bg-gray-900 text-gray-50 relative border-2 border-white">
           <button
             onClick={() => handleDelete(e.id)}
             className="absolute top-0 right-0 bg-red-500 text-white flex justify-center items-center px-3 text-2xl m-2 rounded-full bg-opacity-10 cursor-pointer"
